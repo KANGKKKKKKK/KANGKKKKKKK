@@ -28,8 +28,8 @@ _Starter suggestions: edit `goals.json`; status and progress are never changed b
 - **Opened PR:** [Fix network denials being swallowed by libxposed](https://github.com/KANGKKKKKKK/hyperpguard/pull/1) · [KANGKKKKKKK/hyperpguard](https://github.com/KANGKKKKKKK/hyperpguard) · 2026-11-29
 - **Merged PR:** [docs: add star history charts to READMEs](https://github.com/KANGKKKKKKK/magpie-magisk/pull/15) · [KANGKKKKKKK/magpie\-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-29
 - **Merged PR:** [docs: polish README wording and clarity](https://github.com/KANGKKKKKKK/magpie-magisk/pull/14) · [KANGKKKKKKK/magpie\-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-29
-- **Merged PR:** [docs: 补齐 README 徽章，集中展示六张 Magpie 界面图](https://github.com/KANGKKKKKKK/magpie-magisk/pull/13) · [KANGKKKKKKK/magpie-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-29
-- **Merged PR:** [docs: redesign the Chinese and English guides around first use](https://github.com/KANGKKKKKKK/magpie-magisk/pull/11) · [KANGKKKKKKK/magpie-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-28
+- **Merged PR:** [docs: 补齐 README 徽章，集中展示六张 Magpie 界面图](https://github.com/KANGKKKKKKK/magpie-magisk/pull/13) · [KANGKKKKKKK/magpie\-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-29
+- **Merged PR:** [docs: redesign the Chinese and English guides around first use](https://github.com/KANGKKKKKKK/magpie-magisk/pull/11) · [KANGKKKKKKK/magpie\-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) · 2026-11-28
 
 ## Technical interests
 _Starter examples — replace or remove these in `focus.json`._
