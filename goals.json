@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Explore a small Android privacy-tool improvement",
+    "description": "Starter suggestion — replace this with a goal that matters to you.",
+    "status": "planned",
+    "progress": 0,
+    "priority": "medium"
+  },
+  {
+    "title": "Make one open-source workflow easier to maintain",
+    "description": "Starter suggestion — update the title, status, and progress yourself.",
+    "status": "planned",
+    "progress": 0
+  },
+  {
+    "title": "Document a useful developer or automation workflow",
+    "description": "Starter suggestion — edit or remove this example whenever you like.",
+    "status": "planned",
+    "progress": 0
+  }
+]
