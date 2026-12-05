@@ -1,15 +1,12 @@
 # KANGKKKKKKK
 
-Mostly messing with Android, open-source projects, and fixing things that break.
+Android, open source, and fixing things that break.
 
 ## Projects
 
-[magpie-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) — Runs the [Magpie](https://github.com/yetone/magpie) AI gateway on Android, with boot startup, crash recovery, and local controls.
+[magpie-magisk](https://github.com/KANGKKKKKKK/magpie-magisk) — Magpie AI gateway for Android ([latest release](https://github.com/KANGKKKKKKK/magpie-magisk/releases/tag/v1.4.4)).
 
 ## Contributions
 
-[HyperPGuard](https://github.com/vivibibi30/hyperpguard), an LSPosed privacy module for HyperOS:
-
-- [Unified configuration defaults and added settings migration](https://github.com/vivibibi30/hyperpguard/pull/20).
-- [Enabled builds and structure checks on pull requests](https://github.com/vivibibi30/hyperpguard/pull/21).
-- [Network-blocking fixes and regression tests](https://github.com/vivibibi30/hyperpguard/pull/31) — open PR.
+- [HyperPGuard #31](https://github.com/vivibibi30/hyperpguard/pull/31) — merged.
+- [Gboard Rambler #13](https://github.com/xxz3312/gboard-rambler-api102/pull/13) — open.
